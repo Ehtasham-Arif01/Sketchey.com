@@ -228,4 +228,4 @@ For issues or questions:
 
 **Live Demo:** [https://sketchey.com](https://sketchey.com) 
 
-**Repository:** [github.com/your-username/sketchey.com](https://github.com/Ehtasham-Arif01/Sketchey.com)
+**Repository:** [https://github.com/Ehtasham-Arif01/Sketchey.com]
