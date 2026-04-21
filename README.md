@@ -101,30 +101,7 @@ PassengerPython /home/YOUR_USERNAME/public_html/venv/bin/python
 
 5. **Restart the application** from hPanel Python section
 
-### Alternative Platforms
 
-**Railway (Recommended for Flask)**
-```bash
-npm install -g @railway/cli
-railway login
-railway init
-railway up
-```
-
-**Render**
-```bash
-# Connect GitHub repo to Render
-# Build Command: pip install -r requirements.txt
-# Start Command: python app.py
-```
-
-**Fly.io**
-```bash
-fly launch
-fly deploy
-```
-
-> **Note:** Netlify and Vercel are not suitable for Flask applications as they only support static sites.
 
 ## 📁 Project Structure
 
